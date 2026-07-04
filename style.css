@@ -474,3 +474,12 @@ button.calculate-btn:hover {
     opacity: 0.5;
     pointer-events: none;
 }
+
+/* Focus Visibility */
+button:focus-visible,
+a:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #3B82F6;
+  outline-offset: 2px;
+}
